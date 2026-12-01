@@ -274,6 +274,26 @@
 }
 #let exo = exercice
 
+#let exercise(..titre, body) = {
+  let colors = (rgb("#11898f"), rgb("#ddeef2"))
+  let header = ""
+  align(center, block(
+    width: 100%,
+    radius: 1em,
+    stroke: (paint: colors.at(0), thickness: 2pt),
+
+    clip: true,
+    grid(
+      inset: 0.5em,
+      columns: (10%, 90%),
+      fill: (x, _) => (if (x == 0) { colors.at(0) } else { colors.at(1) }),
+      stroke: (paint: colors.at(0), thickness: 2pt),
+      align(horizon, block(width: 100%, inset: 0.5em, text(2em, white, "✏️"))),
+      align(left, block(inset: 1em, strong(header) + body)),
+    ),
+  ))
+}
+
 
 #let activite(..titre, body) = {
   let colors = (rgb("#11898f"), rgb("#ddeef2"))
@@ -459,3 +479,13 @@
 
 #let cadre(body) = block(inset: 1em, stroke: 1pt, body)
 #let indent(body) = table(inset: 0pt, stroke:0pt, columns:(1fr,15fr))[][#body]
+
+#let pointilles(..n) = {
+  if (n.pos().len() > 0) {
+    for i in range(n.pos().at(0)){
+      align(bottom, line(length: 100%, stroke: (dash: "dotted")))
+    }
+  } else {
+    align(bottom, line(length: 100%, stroke: (dash: "dotted")))
+  }
+}
