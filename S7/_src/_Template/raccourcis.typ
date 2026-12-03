@@ -317,3 +317,7 @@
 #let an = $arrow(n)$
 
 #let arc(body) = $accent(body, \u{23DC})$
+
+
+// On embrasse Jean Toromanoff
+#let opp = $"opp"$

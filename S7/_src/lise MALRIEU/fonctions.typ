@@ -751,13 +751,17 @@ Aïcha l'a compris et souhaite leur en construire un nouveau d'une capacité de 
 #grid(columns:(1fr,2fr), gutter:1em)[
 On travaille en décimètres :
 
-$ Ar = x times (x+3) times 2 = 25\
+$ Vr = x times (x+3) times 2 = 25\
 ssi 2x^2+6x -25 = 0 $
+
+
+
 
 *$x tilde.eq 2.34 d m$*
 ][
 #align(horizon+center, image("assets/td5_21.png", width:70%))
 ]
+#align(center, image("assets/aquarium.png", width:50%))
 
 
 ]
@@ -765,6 +769,60 @@ ssi 2x^2+6x -25 = 0 $
 *Méthodes de résolution en seconde GT :*
 - Géogebra
 - Tableur
+
+#pagebreak()
+#correction("2 - Algorithme dichotomique")[
+On note $x$ la hauteur de l'aquarium en décimètres, on note $Vr(x)$ son volume. De la même manière que dans la méthode précédente, on a pour $x >= 0$ :\
+$ Vr(x) = x times (x+3) times 2 $
+
+$Vr(10) = 260 > 25 ->$ On peut prendre 10 comme borne sup
+
+#grid(columns:(1fr,1.1fr), gutter:0.4em)[
+  #block(fill: rgb("ffffffBA"), stroke:1pt, inset:0.5em, width:100%)[
+    *Variables :* inf, sup, x
+
+    *Entrées :*
+    #indent[
+      - inf $<- 0$ 
+      - sup $<- 10$ 
+      - $x <- (inf+sup)/2$
+    ]
+
+    *Traitement :*
+    #indent[
+      Tant que $abs(Vr(x)-25) > 10^(-4)$ :\
+        #h(2em) si $Vr(x) > 25$ :\
+          #h(4em) sup $<-$ $x$\
+        #h(2em) sinon :\
+          #h(4em) inf $<-$ $x$\
+        #h(2em) $x <- (inf+sup)/2$
+    ]
+    *Sortie :* $x$
+  ]
+][
+  #align(center+horizon)[```python
+def V(x) : return x*(x+3)*2
+
+def dicho(inf, sup):
+  x = (inf+sup)/2
+  
+  while abs(V(x)-25) > 10**(-4):
+    if V(x) > 25:
+      sup = x
+    else:
+      inf = x
+    x = (inf+sup)/2
+
+  return x
+
+```]
+]
+]
+
+
+
+
+
 
 #pagebreak()
 = La dérivation de fonctions en classe de première
@@ -791,3 +849,33 @@ Une fonction $f$ est dite *dérivable en $a$* si le taux d'accroissement $(f(a+h
 - carré
 - inverse]
 
+#pagebreak()
+#exo("2 - TD6")[\
+*1.* À partir du programme de première, quelles sont les étapes à dégager pour introduire la dérivation aux élèves ?\
+*2.* Identifier les points de vigilance, quelles conséquences ?
+]
+
+#grid(columns:(1fr,1fr), gutter:1em)[
+*Filière générale :*
+
+- Point de vue local 
+  - taux de variation
+  - tangente à la courbe représentive en un point + expression littérale
+
+
+- Point de vue global
+  - Fonction dérivable sur un intervalle
+  - Fonction dérivée
+  - Opérations sur les fonctions dérivées
+][
+- Point de vue local 
+  - taux de variation
+  - tangente à la courbe représentive en un point + expression littérale
+
+
+- Point de vue global
+  - Fonction dérivée
+  - dérivée d'une somme
+  - dérivée de $k f$
+  - sens de variation
+]
