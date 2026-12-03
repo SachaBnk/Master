@@ -815,6 +815,7 @@ def dicho(inf, sup):
 
   return x
 
+print(dicho(0, 10))
 ```]
 ]
 ]

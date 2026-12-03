@@ -5,9 +5,6 @@
 #set text(font: "Arial",size: 12pt, lang: "fr")
 #import "@preview/longops:0.2.0": addition, soustraction, multiplication, division, racine
 
-// On embrasse Jean Toromanoff
-#let opp = $"opp"$
-
 #frontpage("Calcul littéral")
 
 #show outline.entry.where(level: 1): it => {
@@ -35,3 +32,128 @@ Mais aussi
 - Fonctions
 ]
 
+#rq("- quelles difficultés en calcul littéral ?")[
+  - Les différents statuts de la lettre
+  - Différentes significations du signe "$=$"
+  - Différents usages des parenthèses
+]
+
+= Les différents statuts de la lettre
+
+*La lettre pour désigner...*
+#grid(columns:(1fr,1fr))[
+#cadre[*En arithmétique :*
+
+  Un objet 
+  - abréviation dans une formule
+  - un point
+  - une unité]
+][
+#cadre[*En algèbre :*
+
+Une variable
+- grandeur
+- quel nombre peut-on mettre à la place de $x$ : $32 times x = 17$
+- fonction
+
+Une indéterminée
+- distributivité
+- identité remarquable
+
+Une inconnue
+- problème et mise en équation
+
+Un paramètre
+- $a x + b ->$ $x$ est l'inconnue et $a$ et $b$ sont les paramètres]
+]
+
+#pagebreak()
+#activite[\- les carrés bordés][
+#cadre[
+  #align(center+horizon)[#grid(gutter: 4em, columns:2)[#table(columns:6, rows:6, 
+  fill: (x, y) =>
+    if x in (0, 5) or y in (0, 5) { gray } else {rgb("FFFFFF")})
+    *$"fig 1"$*
+    ][
+      #align(center)[#table(columns:10, rows:10, 
+  fill: (x, y) =>
+    if x in (0, 9) or y in (0, 9) { gray } else {rgb("FFFFFF")})
+    *$"fig 2"$*
+]
+    ]
+]
+*1.* #indent[*a)* Combien y a-t-il de carreaux gris sur la figure 1 ?\
+*b)*Combien y aura-t-il de carreaux grisés si le nombre de carreaux sur un côté du carré central était de $8$ ?\
+*c)* de 35 ?]
+
+*2.* Écris le programme de calcul que tu as utilisé. Traduis-le en une formule mathématique.\
+*3.* Ces différentes formules sont-elles équivalentes ?\
+*4.* En utilisant une des formules trouvées dans la classe, retrouve le nombre de carreaux sur le côté du carré blanc sachant que le nombre de carrés grisés est $228$.
+]
+
+- *Quel est le statut de la lettre dans les questions 1 et 2 ?*\ $->$ Variable
+- *Dans la question 3 ?*\
+  $->$ Indéterminée
+- *Dans la question 4 ?*\
+  $->$ Inconnue
+]
+
+#pagebreak()
+= Les différentes significations du signe "$=$"
+
+#activite[Voici huit expressions mathématiques, que peut-on dire de ces écritures ? Qu'ont-elles en commun ? Qu'est-ce qui les différencie ?]
+
+- $a = 2, a+3 = 5$
+
+- $A B = C D$
+
+- $100 c m = 1 m$
+
+- $5x + 4 = 11$
+
+- $(a+b)^2 = a^2 + 2 a b + b^2$
+
+- $2 times 3 = 6$\
+  $->$ "ça donne"
+
+- $3 times 10 + 7 = 97 - 5 times 12$
+
+- _en informatique : _ ```python p = p+1```
+
+
+#table(inset:1em, gutter: 1em, columns:(1fr,1fr))[
+  *Géométrie : *$A B = C D$\
+  $->$ deux écritures d'un même objet
+][
+  *Algèbre :* 
+  - équation
+  - identité
+    - id remarquable
+    - distributivité
+  - écritures distinctes d'un même objet
+    - $3+2 = 4+1$
+    - $a+ (b-a)/2 = (a+b)/2$
+
+][
+  *Arithmétique :*\
+  $->$ Annonce le résultat ("ça vaut")
+][
+  *Informatique :* ```python p = p+1```
+]
+
+
+
+#pagebreak()
+= Les différents usages des parenthèses
+
+#exemples[
+- $(2x +1)+(3 times (-x))$\
+  $->$ blocs de calcul
+
+- $2x(4x+1)$
+
+- $-(x+5)$\
+  $->$ opposé
+
+- $f(x) = x^2$
+]
