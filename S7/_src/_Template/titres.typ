@@ -489,3 +489,14 @@
     align(bottom, line(length: 100%, stroke: (dash: "dotted")))
   }
 }
+
+#let tab(..n) = {
+  if (n.pos().len() > 0) {
+    for i in range(n.pos().at(0)){
+      h(2em)
+    }
+  } else {
+    h(2em)
+  }
+}
+#let t = tab
