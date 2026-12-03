@@ -304,6 +304,7 @@
 #let Mat = $"Mat"$
 
 #let redstar = $colr((star))$
+#let redstar2 = $colr((star star))$
 #let Nil = $"Nil"$
 
 #let lien(ancre, body) = link(ancre)[#text()[#underline(body)]]

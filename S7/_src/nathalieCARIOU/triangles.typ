@@ -44,7 +44,7 @@ $->$ Le papier calque permet de comparer avec son voisin
 #pagebreak()
 #exo[Soit $D A C$ un triangle isoscèle en $D$ avec $A C < A D$, et soit $B in [C D]$ tel que $A B =  A C$. On porte $E$ sur la demi-droite $[D A)$, au delà de $A$, tel que $A E = D B$. *Montrer que le triangle $C D E$ est isoscèle en $C$.*]
 
-#demo[
+#correction[
 *On veut mq $hat(E A C) = hat(D B A)$ :*
 
 #indent[
@@ -58,7 +58,9 @@ Donc $hat(A B C) = hat(B C A) = 180°-x$
 
 Les points $D, B$ et $C$ sont alignés,\
 Donc $hat(D B A) = 180° - hat(A B C) = 180° - (180° - x) = x$,\
-Donc $hat(E A C) = hat( D B A)$][#align(horizon+center)[(dessin)]]
+Donc $hat(E A C) = hat( D B A)$][#align(horizon+center)[
+  #align(horizon+center)[#image("assets/ex_isocele1.png", width: 150%)]
+]]
 ]
 
 $hat(E A C) = hat(D B A)$, $A E = D B$ et $A B = A C$ donc les triangles $A C E$ et $D C A$ sont égaux
@@ -76,6 +78,11 @@ Donc $D C D$ est isoscèle en $C$
 ]
 
 #pagebreak()
+= Droites remarquables
+
+== Médiatrices
+#def[La *médiatrice* d'un segment est la droite perpendiculaire à ce segment passant par son milieu.]
+
 #prop[
 $d$ est la médiatrice de $[A B] ssi$ $d$ est l'ensemble des points à égale distance de $A$ et $B$.
 ]
@@ -84,6 +91,14 @@ $d$ est la médiatrice de $[A B] ssi$ $d$ est l'ensemble des points à égale di
 #grid(columns:(1fr,1fr), gutter: 1em)[
 $redimp$ Pythagore ou égalité de triangles ou symétrie axiale\
 (la symétrie axiale est au programme de 6e)
+
+*Donc tout point de la médiatrice de $[A B]$ appartient à l'ensemble des points à égale distance de $A$ et $B$*
+
+#v(0em)
+
+#align(horizon+center)[#image("assets/droite_de_morts.png", width: 100%)]
+
+
 ][
 $redimprev$ Soit $M$ un point du plan tq\ $A M = B M$, et $I$ le milieu de $[A B]$.
 
@@ -92,10 +107,134 @@ $A M = B M$, $A I = B I$ et $M I$ est un sommet commun donc les triangles $A I M
 En particuler $hat(A I M) = hat(B I M)$\
 or $A, I$ et $B$ sont alignés\
 donc $hat(A I M) + hat(B I M) = 180°$\
-ou encore $hat(A I M) = 90°$
+donc $hat(A I M) = 90°$
 
 $M$ appartient à la médiatrice de $[A B]$\
-*donc $(I M)$ est la médiatrice de $[A B]$*
+
+*Donc tout point à égale distance de $A$ et $B$ appartient à la médiatrice de $[A B]$*
+]
+
+#align(center)[
+Donc, par double inclusion, la médiatrice de $[A B]$ est exactement l'ensemble des points à égale distance de $A$ et $B$
 ]
 ]
+
+#pagebreak()
+#proposition("(définition)")[Soit $A B C$ un triangle (non plat). Les médiatrices des côtés sont concourantes en un point. Ce point est le centre d'un cercle passant par $1, B$ et $C$.
+
+Ce cercle est appelé *cercle circonscrit*.]
+
+#demo[
+#align(horizon+center)[#image("assets/cercle_circonscrit.png", width: 50%)]
+
+Soit $O$ le point d'intersection des médiatrices de $[A B]$ et $[B C]$\
+(le triangle est non plat, les médiatrices sont donc sécantes donc le point $O$ existe)
+
+*Les médiatrices sont concourantes :*
+#indent[Dp la propriété précédente, $O A = O B$ et $O B = O C$\
+Donc par transitivité, $O A = O C$\
+Donc $O$ appartient à la médiatrice de $[A C]$ d'après le sens réciproque de la propriété précédente.\
+Donc les trois médiatrices sont concourantes]
+
+*$A, B$ et $C$ sont sur le même cercle*
+#indent[
+On a prouvé que $O A = O B = O C$\
+Donc le cercle de centre $O$ et de rayon $O A$ passe par $A, B$ et $C$.
+]
+]
+
+
+== Hauteurs
+
+#def[Une *hauteur* d'un triangle est une droite passant par un sommet et perpendiculaire à la droite qui porte le côté opposé.]
+
+<hauteur>
+#attention[On pourrait raccourcir ça en "droite perpendiculaire à un segment" mais ça sous-entend quand même qu'on parle de deux droites. (donc on va pas le faire)]
+
+#prop("(définition)")[
+Les trois hauteurs d'un triangle non-plat sont concourantes en un point appelé *orthocentre*
+]
+
+#demo[
+#grid(columns:(3fr, 1fr,5fr))[#align(horizon+center)[#image("assets/hauteurs_1.png", width: 100%)]][#align(horizon)[*$-->$*]][#align(horizon+center)[#image("assets/hauteurs_2.png", width: 100%)]]
+
+Soient $d_A$ la droite parallèle à $(B C)$ passant par $A$, $d_B$ la droite parallèle à $(A C)$ passant par $B$ et $d_C$ la droite parallèle à $(A B)$ passant par $C$.
+On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $d_C$ et $C'$ l'intersection de $d_A$ et $d_B$.
+
+#rq[$C'$ existe car si $d_A$ et $d_B$ étaient parallèles, alors $(C A)$ et $(C B)$ le seraient aussi or $A B C$ est supposé non-plat, c'est donc impossible (pareil pour $A'$ et $B'$)]
+
+*$redstar$ $A, B$ et $C$ sont les milieux respectifs de $[B'C'], [A'C']$ et $[A' B']$*
+#indent[
+  $B'C B A$ est un parallélogramme : $B'C = A B$\
+  $A C A' B$ est un parallélogramme : $C A' = A B$\
+  Donc $B' C = C A'$
+
+  D'autre part $A', C$ et $B'$ sont alignés par construction de $d_C$
+
+  Donc $C$ est le milieu de $[A' B']$
+
+  (Pareil pour $A$ et $B$)
+]
+
+*$redstar2$ $Delta_A perp d_A$ et $Delta_B perp d_B$*
+#indent[
+  Par définition de la hauteur, $Delta_A perp (B C)$\
+  Or $(B C)\/\/d_A$\
+  Donc $Delta_A perp d_A$
+
+  (pareil pour $B$)
+]
+
+*$redstar + redstar2$ : $Delta_A$ est la médiatrice de $[B'C']$ et $Delta_B$ est la médiatrice de $[A'C']$.*
+
+
+On a prouvé dans la prop précédente que les médiatrices d'un triangle sont concourantes. La médiatrice $d$ de $[A'B']$ passe donc par $H$.
+
+#align(horizon+center)[#align(horizon+center)[#image("assets/hauteurs_3.png", width: 65%)]]
+
+
+
+*But : $d$ est la hauteur de $A B C$ passant par $C$*
+#indent[
+  - $d$ coupe $[A'B']$ en son milieu, c'est-à-dire passe par $C$ (vu dans $redstar$)
+  - $d$ est perpendiculaire à $(A'B')$ par def de la médiatrice\
+    Or $(A'B')\/\/(A B)$ par construction\
+    Donc $d$ est perpendiculaire à $(A B)$
+  Donc $d$ est bien la hauteur de $A B C$ passant par $C$
+]
+
+*Donc les trois hauteurs de $A B C$ sont concourantes *
+
+]
+
+
+#activite[exo 1 du TD hauteurs]
+
+*1.*
+#grid(columns:(1fr,1fr), gutter: 1em)[
+*réussites*
+- premier triangle réussi
+- connait la définition de la hauteur
+- construction soignée
+- codage
+][
+*erreurs*
+- incompréhension de l'implicite dans "droite perpendiculaire à un segment"\
+  (#lien(<hauteur>)[voir remarque])
+
+- situation des triangles avec un angle obtus (pour lesquelles deux hauteurs se trouvent à l'extérieur du triangle)
+]
+
+*2. distracteurs :*
+
+réponse 1 : $(B H)$
+#indent[
+$->$ c'est pas la bonne hauteur
+]
+
+réponse 2 : $(C H)$\
+#indent[$->$ la droite $(C H)$ n'est pas tracée sur le graphique, ce qui remet en question son existence auprès des élèves]
+
+réponse 3 : $(A C)$
+#indent[$->$ hauteur issue de $C$ mais pas dans le bon triangle]
 

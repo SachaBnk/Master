@@ -1,6 +1,7 @@
 #import "../_Template/titres.typ" : *
 #import "frontpage.typ" : frontpage
 #import "../_Template/raccourcis.typ" : *
+#import "../_Template/probabilitree.typ" : *
 
 #set text(font: "Arial",size: 12pt, lang: "fr")
 #import "@preview/longops:0.2.0": addition, soustraction, multiplication, division, racine
@@ -54,6 +55,7 @@ Une expérience aléatoire c'est quelque chose dont on connait l'ensemble des r�
 - Vocabulaire ensembliste
 - fluctuation d'échantillonage
 
+#pagebreak()
 *3e :*
 - $P(A union B) + P(A inter B) = P(A) + P(B)$
 - stabilisation des fréquences
@@ -71,11 +73,70 @@ Une expérience aléatoire c'est quelque chose dont on connait l'ensemble des r�
 #grid(columns:(1fr,1fr), gutter:1em)[
 Dans un arbre de possibilités, on observe les issues de l'expérience aléatoire
 
-(dessin)
+#proba-tree-short[
+  - •
+    + 
+    - $P_1$
+      + 
+      - 1
+      +
+      - 2
+      +
+      - 3
+    +
+    - $P_2$
+      + 
+      - 1
+      +
+      - 2
+      +
+      - 3
+    +
+    - $G_1$
+      + 
+      - 1
+      +
+      - 2
+      +
+      - 3
+    +
+    - $G_2$
+      + 
+      - 1
+      +
+      - 2
+      +
+      - 3
+]
+
+
+
 ][
 Dans un arbre de dénombrement on compte les issues des évenements de l'experience aléatoire (rappel : un évenement c'est un sous-ensemble de l'univers)
 
-(dessin)
+#proba-tree-short[
+  - •
+    + 2
+    - P
+      + 
+      - 1 
+      +
+      - 2
+      +
+      - 3
+    + 2
+    - G
+      + 
+      - 1
+      +
+      - 2
+      +
+      - 3
+]
+
+Par ex on a $2 times 1$ issues qui composent l'évènement $(P, 1)$\
+($(P_1, 1)$ et $(P_2, 1)$)
 ]
 ]
+
 
