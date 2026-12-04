@@ -50,7 +50,7 @@ $->$ Le papier calque permet de comparer avec son voisin
 #indent[
 #grid(columns:(2fr, 1fr))[On note $x$ l'angle $hat(E A C)$,
 $hat(D A C) = 180°-x$,\ 
-or le triangle $A D C$ est isocsèle en $D$,\ 
+or le triangle $A D C$ est isocèle en $D$,\ 
 donc $hat(A C D) = 180°-x$
 
 Par construction $A B = A C$ : $A B C$ isocèle en $A$,\
