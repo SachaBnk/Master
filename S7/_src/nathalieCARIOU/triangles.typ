@@ -42,7 +42,7 @@ $->$ Le papier calque permet de comparer avec son voisin
 ]
 
 #pagebreak()
-#exo[Soit $D A C$ un triangle isoscèle en $D$ avec $A C < A D$, et soit $B in [C D]$ tel que $A B =  A C$. On porte $E$ sur la demi-droite $[D A)$, au delà de $A$, tel que $A E = D B$. *Montrer que le triangle $C D E$ est isoscèle en $C$.*]
+#exo[Soit $D A C$ un triangle isocèle en $D$ avec $A C < A D$, et soit $B in [C D]$ tel que $A B =  A C$. On porte $E$ sur la demi-droite $[D A)$, au delà de $A$, tel que $A E = D B$. *Montrer que le triangle $C D E$ est isocèle en $C$.*]
 
 #correction[
 *On veut mq $hat(E A C) = hat(D B A)$ :*
@@ -53,7 +53,7 @@ $hat(D A C) = 180°-x$,\
 or le triangle $A D C$ est isocsèle en $D$,\ 
 donc $hat(A C D) = 180°-x$
 
-Par construction $A B = A C$ : $A B C$ isoscèle en $A$,\
+Par construction $A B = A C$ : $A B C$ isocèle en $A$,\
 Donc $hat(A B C) = hat(B C A) = 180°-x$
 
 Les points $D, B$ et $C$ sont alignés,\
@@ -69,7 +69,7 @@ Donc $hat(B D A) = hat(A E C)$,\
 Or $hat(B D A) = hat(C D E)$ et $hat(A E C) = hat(D E C)$,\
 Donc $hat(E D C) = hat( D E C)$
 
-Donc $E C D$ est isoscèle en $C$
+Donc $E C D$ est isocèle en $C$
 ]
 
 #rq[\- points à améliorer pour cet enoncé][
