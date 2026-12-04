@@ -69,7 +69,7 @@ Donc $hat(B D A) = hat(A E C)$,\
 Or $hat(B D A) = hat(C D E)$ et $hat(A E C) = hat(D E C)$,\
 Donc $hat(E D C) = hat( D E C)$
 
-Donc $D C D$ est isoscèle en $C$
+Donc $E C D$ est isoscèle en $C$
 ]
 
 #rq[\- points à améliorer pour cet enoncé][
@@ -159,9 +159,9 @@ Les trois hauteurs d'un triangle non-plat sont concourantes en un point appelé 
 #grid(columns:(3fr, 1fr,5fr))[#align(horizon+center)[#image("assets/hauteurs_1.png", width: 100%)]][#align(horizon)[*$-->$*]][#align(horizon+center)[#image("assets/hauteurs_2.png", width: 100%)]]
 
 Soient $d_A$ la droite parallèle à $(B C)$ passant par $A$, $d_B$ la droite parallèle à $(A C)$ passant par $B$ et $d_C$ la droite parallèle à $(A B)$ passant par $C$.
-On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $d_C$ et $C'$ l'intersection de $d_A$ et $d_B$.
+On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $d_C$ et $C'$ l'intersection de $d_A$ et $d_B$. Enfin, $Delta_A$ et $Delta_B$ sont les hauteurs passant respectivement par $A$ et $B$, et se croisent en $H$.
 
-#rq[$C'$ existe car si $d_A$ et $d_B$ étaient parallèles, alors $(C A)$ et $(C B)$ le seraient aussi or $A B C$ est supposé non-plat, c'est donc impossible (pareil pour $A'$ et $B'$)]
+#rq[$C'$ existe car si $d_A$ et $d_B$ étaient parallèles, alors $(C A)$ et $(C B)$ le seraient aussi or $A B C$ est supposé non-plat, c'est donc impossible (pareil pour $A'$, $B'$ et $H$)]
 
 *$redstar$ $A, B$ et $C$ sont les milieux respectifs de $[B'C'], [A'C']$ et $[A' B']$*
 #indent[
@@ -185,7 +185,7 @@ On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $
   (pareil pour $B$)
 ]
 
-*$redstar + redstar2$ : $Delta_A$ est la médiatrice de $[B'C']$ et $Delta_B$ est la médiatrice de $[A'C']$.*
+*$redstar et redstar2$ : $Delta_A$ est la médiatrice de $[B'C']$ et $Delta_B$ est la médiatrice de $[A'C']$.*
 
 
 On a prouvé dans la prop précédente que les médiatrices d'un triangle sont concourantes. La médiatrice $d$ de $[A'B']$ passe donc par $H$.
