@@ -136,7 +136,7 @@ Donc par transitivité, $O A = O C$\
 Donc $O$ appartient à la médiatrice de $[A C]$ d'après le sens réciproque de la propriété précédente.\
 Donc les trois médiatrices sont concourantes]
 
-*$A, B$ et $C$ sont sur le même cercle*
+*$A, B$ et $C$ sont sur le même cercle :*
 #indent[
 On a prouvé que $O A = O B = O C$\
 Donc le cercle de centre $O$ et de rayon $O A$ passe par $A, B$ et $C$.
@@ -159,11 +159,11 @@ Les trois hauteurs d'un triangle non-plat sont concourantes en un point appelé 
 #grid(columns:(3fr, 1fr,5fr))[#align(horizon+center)[#image("assets/hauteurs_1.png", width: 100%)]][#align(horizon)[*$-->$*]][#align(horizon+center)[#image("assets/hauteurs_2.png", width: 100%)]]
 
 Soient $d_A$ la droite parallèle à $(B C)$ passant par $A$, $d_B$ la droite parallèle à $(A C)$ passant par $B$ et $d_C$ la droite parallèle à $(A B)$ passant par $C$.
-On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $d_C$ et $C'$ l'intersection de $d_A$ et $d_B$. Enfin, $Delta_A$ et $Delta_B$ sont les hauteurs passant respectivement par $A$ et $B$, et se croisent en $H$.
+On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $d_C$ et $C'$ l'intersection de $d_A$ et $d_B$. Enfin, $Delta_A$ et $Delta_B$ sont les hauteurs de $A B C$ passant respectivement par $A$ et $B$, et se croisent en $H$.
 
 #rq[$C'$ existe car si $d_A$ et $d_B$ étaient parallèles, alors $(C A)$ et $(C B)$ le seraient aussi or $A B C$ est supposé non-plat, c'est donc impossible (pareil pour $A'$, $B'$ et $H$)]
 
-*$redstar$ $A, B$ et $C$ sont les milieux respectifs de $[B'C'], [A'C']$ et $[A' B']$*
+*$redstar$ $A, B$ et $C$ sont les milieux respectifs de $[B'C'], [A'C']$ et $[A' B']$ :*
 #indent[
   $B'C B A$ est un parallélogramme : $B'C = A B$\
   $A C A' B$ est un parallélogramme : $C A' = A B$\
@@ -176,7 +176,7 @@ On note $A'$ l'intersection de $d_B$ et $d_C$, $B'$ l'intersection de $d_A$ et $
   (Pareil pour $A$ et $B$)
 ]
 
-*$redstar2$ $Delta_A perp d_A$ et $Delta_B perp d_B$*
+*$redstar2$ $Delta_A perp d_A$ et $Delta_B perp d_B$ :*
 #indent[
   Par définition de la hauteur, $Delta_A perp (B C)$\
   Or $(B C)\/\/d_A$\
@@ -194,7 +194,7 @@ On a prouvé dans la prop précédente que les médiatrices d'un triangle sont c
 
 
 
-*But : $d$ est la hauteur de $A B C$ passant par $C$*
+*$d$ est la hauteur de $A B C$ passant par $C$ :*
 #indent[
   - $d$ coupe $[A'B']$ en son milieu, c'est-à-dire passe par $C$ (vu dans $redstar$)
   - $d$ est perpendiculaire à $(A'B')$ par def de la médiatrice\
