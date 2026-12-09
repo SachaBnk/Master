@@ -322,3 +322,5 @@
 
 // On embrasse Jean Toromanoff
 #let opp = $"opp"$
+
+#let wip = align(center, image("WIP.png", width: 50%))

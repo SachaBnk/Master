@@ -63,7 +63,7 @@ Soit E un espace vectoriel réel. Un *produit scalaire* est...
 - mq si $(ai, aj)$ est une base orthonormée, $au mat(x; y), av mat(x';y')$ dans la base $(ai, aj)$, alors $au dot av = x x' + y y'$]
 
 
-#demo[rattraper]
+#demo[#wip]
 
 
 #memo[
@@ -94,5 +94,5 @@ $ A C^2 = A B^2 + B C^2 - 2 A B dot B C cos(hat(A B C)) $
 - Si je connais les trois longueurs, alors je connais les trois angles
 ]
 
-#demo[rattraper]
+#demo[#wip]
 
