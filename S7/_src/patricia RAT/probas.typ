@@ -31,7 +31,7 @@ Une expérience aléatoire c'est quelque chose dont on connait l'ensemble des r�
 
 #ex[Piocher dans un sac c'est une expérience aléatoire si je connais la composition du sac, mais c'est du hasard sinon.]
 
-= I. Progression
+= Progression
 
 *CM1 :* 
 - Identifie les expériences aléatoires et les issues
@@ -139,4 +139,40 @@ Par ex on a $2 times 1$ issues qui composent l'évènement $(P, 1)$\
 ]
 ]
 
+#pagebreak()
+#exo[On lance un dé équilibré à six faces numérotées de 1 à 6. *1. Placer sur le segment ci-dessous les évenements suivants :*
+#align(center)[
+  Impossible                 1 chance sur 2                   Certain    \
+  |------------------------------|------------------------------|
+]
+A : " obtenir un nombre pair"\
+B : "obtenir 7"\
+C : "obtenir 2"\
+D : "obtenir un nombre inférieur à 10"\
+E : "obtenir un nombre supérieur ou égal à 6"
+
+*2. Calculer les probabilités de ces évenements*
+]
+
+#rq[Cet exo permet d'introduire le fait qu'une proba c'est un nombre entre 0 et 1 (et plus un nombre de chances sur un nombre)]
+
+#activite[
+Proposer une situation forçant un sixième à utiliser les probabilités en tant que nombre, plutôt que fraction.
+]
+$->$ Dans quel paquet ai-je le plus de chances de piocher une carte qui n'est pas une tête ? Un jeu de 32 cartes ou de 52 cartes ?
+
+$ 20/32 >=^? 40/52 $
+
+on peut simplifier les probas en $5/8$ et $10/13$, mais même avec ça on va préférer approximer ces probabilités à la calculette.
+
+
+= Simulations
+
+Trois outils informatiques :
+- tableur
+- scratch
+- python
+
+scratch : c'est galère\
+python : au collège ça sert surtout au prof, pas trop aux élèves
 

@@ -1,5 +1,5 @@
 #import "audifamam.typ": audifamam
-
+#import "@preview/one-liner:0.3.0": shrink-to-width
 
 #let definition(..titre, body) = {
   let color_def = (rgb("#d43333"), rgb("#fbd1d1"))
@@ -267,7 +267,7 @@
       columns: (10%, 90%),
       fill: (x, _) => (if (x == 0) { colors.at(0) } else { colors.at(1) }),
       stroke: (paint: colors.at(0), thickness: 2pt),
-      align(horizon, block(width: 100%, inset: 0.5em, text(2em, white, "✏️"))),
+      align(horizon, block(width: 100%, text(2em, white, shrink-to-width("✏️")))),
       align(left, block(inset: 1em, strong(header) + body)),
     ),
   ))
