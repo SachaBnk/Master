@@ -63,7 +63,7 @@ Soit E un espace vectoriel réel. Un *produit scalaire* est...
 - mq si $(ai, aj)$ est une base orthonormée, $au mat(x; y), av mat(x';y')$ dans la base $(ai, aj)$, alors $au dot av = x x' + y y'$]
 
 
-(rattraper :3)
+#demo[rattraper]
 
 
 #memo[
@@ -81,6 +81,9 @@ $->$ demo 2 : activité précédente
 ]
 
 
+#pagebreak()
+= Théorème d'Al Kashi
+
 #thm[d'Al Kashi][
 Soit $A B C$ un triangle
 $ A C^2 = A B^2 + B C^2 - 2 A B dot B C cos(hat(A B C)) $
@@ -90,4 +93,6 @@ $ A C^2 = A B^2 + B C^2 - 2 A B dot B C cos(hat(A B C)) $
   - Si je connais les longueurs de deux côtés et l'angle entre les deux, alors je connais la longueur du dernier côté
 - Si je connais les trois longueurs, alors je connais les trois angles
 ]
+
+#demo[rattraper]
 
