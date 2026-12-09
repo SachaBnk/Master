@@ -238,3 +238,98 @@ réponse 2 : $(C H)$\
 réponse 3 : $(A C)$
 #indent[$->$ hauteur issue de $C$ mais pas dans le bon triangle]
 
+#pagebreak()
+#exo("- Source RALLYE MATHS TRANSALPIN")[
+On considère le triangle $A B C$, tel que $B C = 24m$ et $A C = 18m$. On place $E$ sur $[B C]$ et $F$ sur $[A C]$.\
+*À quelle distance de $C$ doit-on placer les points $E$ et $F$ pour que les triangles $A B E, A E F$ et $F E C$ aient la même aire ?*
+
+]
+
+#correction[
+
+On place $E$ tel que $B E = 1/2 E C$\
+*$Ar_(A E C) = 2 Ar_(A B E)$ :* 
+#indent[
+On note $h$ la hauteur de $A B E$ passant par $A$, et $M$ l'intersection de $h$ et $(B C)$
+
+$h$ est perpendiculaire à $(B E)$ par définition, donc perpendiculaire à $(E C)$.\
+- $h$ et $(E C)$ sont perpendiculaires
+- $h$ passe par $A$
+donc $h$ est la hauteur de $A E C$ passant par $A$
+
+$Ar_(A B E) = (B E times M A)/2$ et $Ar_(A E C) = (E C times M A)/2$\
+Or on a posé $E$ tel que $E C = 2 B E$ :
+#grid(columns: (1fr,1fr))[$ Ar_(A E C) &= (M A times E C)/2\
+&= (M A times 2 B E)/2\
+&= 2((M A times B E)/2)\
+Ar_(B E C) &= 2Ar_(A B E) $][#image("assets/transalpin1.png")]
+]
+
+On place $F$ au milieu de $[A C]$\
+On a un résultat au programme qui dit que si $F$ est le milieu de $[A C]$, alors $Ar_(A E F) = Ar_(E C F)$ (La preuve est similaire)\
+
+*$Ar_(A B E) = Ar_(A E F) = Ar_(E C F)$ :*
+#indent[
+On sait que $Ar_(A E F) = Ar_(E C F)$, donc $Ar_(A E C) = Ar_(A E F) + Ar_(E C F) = 2 times Ar_(A E F)$\
+Or on a prouvé que $Ar_(A B E) = 1/2 Ar_(A E C)$,\ 
+donc $Ar_(A B E) = 1/2 times (2Ar_(A E F)) = Ar_(A E F)$\
+Donc $Ar_(A B E) = Ar_(A E F) = Ar_(E C F)$
+]
+
+*Donc $E C = 2/3 B C = 16m$ et $F C = 1/2 A C = 9m$*
+]
+
+#pagebreak()
+#rq("- Difficultés")[
+- Les élèves peuvent pas calculer l'aire du triangle $A B C$ pour essayer des trucs
+ 
+- le triangle semble rectangle
+- la hauteur est hors des triangles
+]
+
+== Médianes
+
+#def[Une *médiane* d'un triangle est une droite qui passe par un sommet de ce triangle, et coupant le côté opposé en son milieu.]
+
+#prop("(définition)")[Les trois médianes d'un triangle (non-plat) sont concourantes en un point appelé *centre de gravité*.]
+
+#demo[
+
+#align(center, image("assets/medianes1.png", width:36%))
+On note $D$ le milieu de $[B C]$. Soit $G$ l'intersection des médianes passants par $B$ et $C$, On note $A'$ le symétrique de $A$ par rapport au point $G$.
+
+*$C G B A'$ est un parallélogramme :*
+#indent[
+#grid(columns:(1fr, 2fr))[#align(center+horizon, image("assets/medianes2.png", width:100%))][#align(horizon)[On note $E$ et $F$ les milieux respectifs de $[A C]$ et $[A B]$.\
+Par définition de la symétrie centrale, $G$ est le milieu de $[A A']$\
+Par le théorème des milieux, $(B A')$ est parallèle à $(F G) = (G C)$
+
+De même, $(A'C)$ est parallèle à $(G E) = (B G)$]
+]
+
+]
+
+Les diagonales d'un parallélogramme se coupent en leur milieux, donc $(G A')$ passe par $D$, ou encore $G, A'$ et $D$ sont alignés\
+Or $A, G$ et $A'$ sont alignés (par définition de la symétrie centrale)
+
+*Donc $A, G$ et $D$ sont alignés, les trois médianes sont concourantes.*
+]
+
+
+#prop[
+La médiane d'un triangle le partage en deux triangles de même aire.
+]
+
+#demo[
+#align(center, image("assets/medianes3.png", width:40%))
+
+Soit $M$ le milieu de $[B C]$, on pose $h$ la hauteur de$A B C$.\
+$h perp (C M)$ donc $h$ est une hauteur de $A M C$\
+$h perp (M B)$ donc $h$ est une hauteur de $A B M$
+
+$Ar_(A M C) = (A H times C M)/2$\ 
+or $C M = M B$
+
+$ Ar_(A M C) &= (A H times C M)/2 = (A H times M B)/2 = Ar_(A B M) $
+
+]
