@@ -57,10 +57,11 @@ Soit E un espace vectoriel réel. Un *produit scalaire* est...
 ]
 
 
-#activite[
-- Montrer que le pdt scal du lycée est un pdt scalaire au sens du supérieur
+#prop[
+- Le produit scalaire du lycée est un pdt scalaire au sens du supérieur
 
-- mq si $(ai, aj)$ est une base orthonormée, $au mat(x; y), av mat(x';y')$ dans la base $(ai, aj)$, alors $au dot av = x x' + y y'$]
+- Si $(ai, aj)$ est une base orthonormée, $au mat(x; y), av mat(x';y')$ dans la base $(ai, aj)$,\ 
+  alors $au dot av = x x' + y y'$]
 
 
 #demo[#wip]
