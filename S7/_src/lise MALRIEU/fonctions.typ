@@ -19,7 +19,7 @@
   v(12pt)
   strong(it)
 }
-#show heading.where(level: 2): set heading(outlined: false)
+// #show heading.where(level: 2): set heading(outlined: false)
 #text(1.3em)[#outline(title : "")]
 \ \
 #pagebreak()
@@ -880,3 +880,59 @@ Une fonction $f$ est dite *dérivable en $a$* si le taux d'accroissement $(f(a+h
   - dérivée de $k f$
   - sens de variation
 ]
+
+
+#pagebreak()
+== Analyse d'activité d'intro
+
+*Plusieurs étapes :*
+0. automatismes en amont
++ Observation\ 
+  $->$ objectif : localement, faire asssimiler une portion de courbe à une droite
++ Observation (variation du point sur la courbe)\ 
+  $->$ objectif : introduction de la tangente comme limite des sécantes
++ Lien entre les phases 1 et 2\
+  $->$ objectif : tangente = modèle de droite local
+#grid(columns: (1fr,1fr), gutter:0.5em)[
+
+*Intérêts :*
+- Approche graphique
+- Exemple concret et pas sur la courbe d'une fonction de référence
+][
+*Limites :*
+- Uniquement le registre graphique
+]
+
+
+#activite[
+#wip
+]
+
+
+- comment procéder
+- bloquages
+
+=== Analyse à priori
+
+#table(columns:(0.5fr,1fr,1fr), table.header([],[*Comment procèdent les élèves*], [*Quelles difficultés*]))[
+  Partie 1][
+    - Observent la courbe
+    - essayent de la qualifier visuellement (croissance)
+
+  ][
+    - déterminer des intervalles sur lesquels iels observent la fonction
+    - remobiliser le coef directeur
+  ][
+  Partie 2][
+  - première droite en classe entière (au tableau)
+  - les autres en autonomie
+  ][
+  - construction précise des droites prend du temps
+  - plus les points sont rapprochés, plus la construction est difficile
+  ][
+  Partie 3][
+
+  ][
+  - Comprendre le lien entre courbe et tangente au niveau local
+  - Analyse locale / globale
+  ]
