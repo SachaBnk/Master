@@ -312,7 +312,7 @@ De même, $(A'C)$ est parallèle à $(G E) = (B G)$]
 Les diagonales d'un parallélogramme se coupent en leur milieux, donc $(G A')$ passe par $D$, ou encore $G, A'$ et $D$ sont alignés\
 Or $A, G$ et $A'$ sont alignés (par définition de la symétrie centrale)
 
-*Donc $A, G$ et $D$ sont alignés, les trois médianes sont concourantes.*
+Donc $A, G$ et $D$ sont alignés : *les trois médianes sont concourantes.*
 ]
 
 
@@ -332,4 +332,86 @@ or $C M = M B$
 
 $ Ar_(A M C) &= (A H times C M)/2 = (A H times M B)/2 = Ar_(A B M) $
 
+]
+
+== Bissectrice
+
+#def[La *bissectrice* d'un angle est la droite qui partage cet angle en deux angles adjacents de même mesure]
+
+#prop[
+La bissectrice d'un angle est l'ensemble des points équidistants des côtés de l'angle
+]
+
+#demo[
+
+#wip
+
+#grid(columns: (1fr,1fr), gutter: 0.5em)[
+$redinc$ : Soit $M$ un point de la bissectrice, et $M', M''$ les projetés orthogonaux de $M$ respectivement sur $d_1$ et $d_2$\
+
+*Les triangles $A M M'$ et $A M M''$ sont égaux :*
+#indent[Par hypothèse, $hat(M A M') = hat(M A M'')$\ 
+or $hat(A M' M) = hat(A M'' M) = 90 °$\
+donc $hat(A M M') = hat(A M M'')$\
+Les angles sont deux à deux égaux, les deux triangles sont donc égaux
+]
+
+Les côtés sont donc deux à deux de même longueur,\
+*donc $M M' = M M''$*
+
+][
+$redincrev$ : Soit $M$ à égale distance des côtés de l'angle, et $M', M''$ les projetés orthogonaux de $M$ respectivement sur $d_1$ et $d_2$\
+
+*Les triangles $A M M'$ et $A M M''$ sont égaux :*
+#indent[
+Par hypothèse $M M' = M M''$\
+or $[A M]$ est un côté commun\
+donc, dp le thm de Pythagore : $A M' = A M''$
+]
+
+Les angles sont donc deux à deux de même mesure,\
+*donc $hat(M A M') = hat(M A M'')$*
+]
+]
+
+#pagebreak()
+#def[
+Les bissectrices d'un triangle sont les bissectrices de ses angles
+]
+
+#prop("(définition)")[
+Les 3 bissectrices d'un triangle (non-plat) se coupent en un point, centre du cercle tangent aux trois côtés du triangle, appelé *cercle inscrit*
+]
+
+#demo[
+#wip
+
+On considère le triangle $A B C$\
+On note $I$ l'intersection des bissectrices de $hat(A B C)$ et $hat(B C A)$ (on les note respectivement $Delta_B$ et $Delta_C$)
+
+*Les trois bissectrices sont concourantes :*
+#indent[
+- $I in Delta_B$ donc $I$ est à égale distance de $(A B)$ et $(C B)$
+- $I in Delta_C$ donc $I$ est à égale distance de $(A C)$ et $(B C)$
+Donc $I$ est à égale distance de $(A B)$ et $(A C)$\
+$I$ est sur la bissectrice de $hat(B A C)$
+
+
+]
+On note $d$ la distance entre $I$ et $(A B)$, on pose $Cr$ le cercle de centre $I$ et de rayon $d$.\
+
+La distance entre $I$ et $(A B)$ vaut $d$, donc $(A B)$ est une tangente de $Cr$\
+D'autre part, la distance entre $I$ et $(A C)$ vaut $d$, donc $(A C)$ est une tangente de $Cr$\
+(Même chose pour $(B C)$)
+
+$Cr$ est bien le cercle inscrit de $A B C$, de centre $I$
+]
+
+#pagebreak()
+#exo[Soit $A B C$ un triangle non-plat\
+On appelle $d$ la bissectrice de l'angle $hat(B A C)$, elle coupe le côté $[ B C]$ en $I$\
+Montrer que $(I B)/(I C) = (A B)/(A C)$]
+
+#correction[
+  #wip
 ]

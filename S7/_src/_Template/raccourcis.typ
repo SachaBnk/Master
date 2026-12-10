@@ -30,6 +30,8 @@
 #let imprevnot = $arrow.double.l.not$
 #let redimp = $#text(red)[*$imp$*]$
 #let redimprev = $#text(red)[*$imprev$*]$
+#let redinc = text(red)[*$subset$*]
+#let redincrev = text(red)[*$supset$*]
 
 #let Vr = $cal(V)$
 #let Dr = $cal(D)$

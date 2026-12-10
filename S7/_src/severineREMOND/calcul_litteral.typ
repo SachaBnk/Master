@@ -157,3 +157,68 @@ Un paramètre
 
 - $f(x) = x^2$
 ]
+
+= Étude du programme
+
+== Transformation d'expressions
+
+#rq[
+Preuve de "la somme de deux multiple de 7 est un multiple de 7"\
+$->$ Ils vont vouloir écrire $7 times n + 7 times n$
+
+Pour leur faire sentir qu'il faut prendre deux lettres différentes :
+- automatismes, travailler la substitution
+- utiliser des parenthèses comme séparateur de bloc :\ 
+  $(7 times n) + (7 times n)$
+]
+
+#pagebreak()
+#ex[
+$ 29 times 21 = ... ? $
+
+#grid(columns: (1fr,1fr), gutter:1em)[
+  $ &29 times 21\
+  &= (30 - 1) times 21\
+  &= 30 times 21 - 21 $
+][
+  $29 times 20 + 29$\
+  $->$ fait penser à une opération posée
+
+  #multiplication(29, 21)
+]
+]
+
+#demo("graphique des distributivités")[
+
+#grid(columns:(1fr,1fr), gutter:0.5em, inset:1em)[
+  #table(rows: (3em), columns:(1fr,2fr))[$k times a$][$k times b$]
+][
+  #table(rows: (2em,2.7em),columns:(1.5fr,2fr))[$a times c$][$a times d$][$b times c$][$b times d$]
+]
+]
+
+#rq[passe souvent mieux auprès des élèves pour se convaincre de la distributivité que la preuve algébrique
+
+une fois qu'iels se sont détaché$dot$es de l'image des rectagles, on peut leur dire que ça marche si $a, b, c$ et/ou $d$ sont négatifs.]
+
+- refléxion sur le choix de la forme de l'expression (développement, réduction, factorisation)
+
+#pagebreak()
+== Résolution de problèmes
+
+#activite[
+  #table(gutter: 1em, columns:(1fr), inset:0.5em)[
+    *1.* Alex a choisi un nombre. Iel le multiplie par 3 puis ajoute 5. *Quel est ce nombre si le résultat qu'iel obtient est $8.9$ ? $3725$ ?*
+  ][
+    *2.* Alice et Bob choisissent un même nombre. Alice le multiplie par 5 puis retranche 1. Bob le multiplie par 3 puis ajoute 2. *Quel est ce nombre si Alice et Bob obtiennent le même résultat ?*
+  ][
+    *3.* Armand et Brigitte choisissent un même nombre. Armand le multiplie par 26 puis ajoute 22. Brigitte le multiplie par 6 puis ajoute 149. *Quel est ce nombre si Armand et Brigitte obtiennent le même résultat ?*
+  ][
+    *4.* Aline et Bastien choisissent un même nombre. Aline le multiplie par 5 puis retranche 2. Bastien le multiplie par 5 puis ajoute 3. *Quel est ce nombre si Alice et Bob obtiennent le même résultat ?*
+  ]
+]
+
+*1.* essai-erreurs ou remonter l'algo\
+*2.* essai-erreurs ou poser l'équation\
+*3.* essai-erreurs devient compliqué\
+*4.* obligés de poser l'équation
