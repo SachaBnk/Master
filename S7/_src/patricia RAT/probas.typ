@@ -176,3 +176,38 @@ Trois outils informatiques :
 scratch : c'est galère\
 python : au collège ça sert surtout au prof, pas trop aux élèves
 
+#pagebreak()
+= Étude de situations
+
+
+#activite("- IREM d'Aquitaine")[\
+#cadre[Enzo : "Y'a une proba de $1/3$ d'avoir une fille et un fils."\
+Jade : "Y'a une proba de $1/2$ d'avoir une fille et un fils"
+
+Tom lance plein de fois deux pièces pour être fixé
+
+(questions)
+]
+]
+
+- niveau 3e pour la stabilisation des fréquences (question 5), 4e le reste
+- issues / évenements
+
+
+#activite[
+#grid(columns:(1fr,1fr), gutter:0.5em)[
+#cadre[*Exercice 1 :* Un digicode est composé d'une lettre A, B ou C suivie d'un chiffre 1, 2 ou 3. On choisit une combinaison au hasard, quelle est la probabilité d'obtenir le bon code ?]
+][
+#cadre[
+*Exercice 2 :* Le sac A contient 2 jetons rouges numérotés 1 et 2 et un jeton blanc numéroté 1, le sac B contient 2 jetons rouges numérotés 3 et 4 et 2 jetons noirs numérotés 1 et 2. On tire un jeton dans le sac A puis dans le sac B, quelle est la probabilité de tirer deux jetons rouges ?
+]
+]
+
+- *Quelle différence ?* $->$ le 1 est plus simple
+- *Proposer plusieurs méthodes de correction*
+- *Quel intérêt en troisième ?*
+]
+
+
+#pagebreak()
+

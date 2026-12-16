@@ -102,7 +102,7 @@ $redimp$ Pythagore ou égalité de triangles ou symétrie axiale\
 ][
 $redimprev$ Soit $M$ un point du plan tq\ $A M = B M$, et $I$ le milieu de $[A B]$.
 
-$A M = B M$, $A I = B I$ et $M I$ est un sommet commun donc les triangles $A I M$ et $B I M$ sont égaux
+$A M = B M$, $A I = B I$ et $M I$ est un côté commun donc les triangles $A I M$ et $B I M$ sont égaux
 
 En particuler $hat(A I M) = hat(B I M)$\
 or $A, I$ et $B$ sont alignés\

@@ -38,7 +38,10 @@ Mais aussi
   - Différents usages des parenthèses
 ]
 
-= Les différents statuts de la lettre
+
+= Les difficultés du calcul littéral
+
+== Les différents statuts de la lettre
 
 *La lettre pour désigner...*
 #grid(columns:(1fr,1fr))[
@@ -99,7 +102,7 @@ Un paramètre
 ]
 
 #pagebreak()
-= Les différentes significations du signe "$=$"
+== Les différentes significations du signe "$=$"
 
 #activite[Voici huit expressions mathématiques, que peut-on dire de ces écritures ? Qu'ont-elles en commun ? Qu'est-ce qui les différencie ?]
 
@@ -144,7 +147,7 @@ Un paramètre
 
 
 #pagebreak()
-= Les différents usages des parenthèses
+== Les différents usages des parenthèses
 
 #exemples[
 - $(2x +1)+(3 times (-x))$\
@@ -222,3 +225,133 @@ une fois qu'iels se sont détaché$dot$es de l'image des rectagles, on peut leur
 *2.* essai-erreurs ou poser l'équation\
 *3.* essai-erreurs devient compliqué\
 *4.* obligés de poser l'équation
+
+
+#pagebreak()
+= D'une démarche de résolution arithmétique à une résolution algébrique
+
+#exo[
+#cadre[
+Camille rend visite à sa grand-mère qui lui donne $12.50€$.\
+Iel achète un livre de $32€$. Il lui reste $23€$.\
+*Combien avait-iel avant de rendre visite à sa grand-mère ?*
+]
+
+$->$ Écrire la résolution arithmétique et la résolution algébrique
+]
+
+#correction[
+#grid(columns:(1fr,1fr), gutter:0.5em)[
+*Arithmétique :*
+
+Iel a $23€$ à la fin
+$ 23 + 32 = 55 $
+Iel avait $55€$ avant d'acheter le livre
+$ 55 - 12.50 = 42.50 $
+Iel avait $42.50€$ avant de rendre visite à sa grand-mère
+][
+*Algébrique :*
+
+On note $x$ la somme d'argent qu'avait Camille.\
+
+$ x + 12.50 - 32 &= 23\
+x &= 32 + 23 - 12.5\
+&= 42.5 $
+
+Iel avait $42.50€$ avant de rendre visite à sa grand-mère
+]
+]
+
+#rq[Les élèves ne vont pas voir l'interet de la mise en équation avec ce genre d'exo]
+
+#pagebreak()
+#exo[
+Pour halloween, Michel a récolté des friandises. Il a récolté 3 fois plus de sucettes que de bonbons et 20 chocolats. Au total il a eu $120$ sucreries.\
+*Combien de bonbons Michel a-t-il obtenu ?*
+]
+
+#correction[
+#grid(columns:(1fr,1fr), gutter:0.5em)[
+*Arithmétique :*
+
+$ 120 - 20 = 100 $
+Michel a 100 bonbons et sucettes
+$ 100 div 4 = 25 $
+Michel a 25 bonbons
+][
+*Algébrique :* ok
+]
+]
+
+#rq[Ici l'élève peut retrouver 25 arithmétiquement, il faudrait ne pas travailler avec les décompositions de 100 pour læ motiver]
+
+
+- *Principe 1 : proposer des problèmes dans lesquels les outils introduits sont nécessaires*
+- *Principe 2 : Ne pas indiquer de méthode de résolution* (en particulier l'usage d'une lettre)
+
+#memo[
+*Au niveau des démarches de résolution *
+- en arithmétique : du connu vers l'inconnu
+- en algèbre : du connu vers l'inconnu
+
+*Au niveau des procédures de résolution*
+- en arithmétique : intuitives, essai-ajustements
+- en algèbre : algorithmiques, formules
+]
+
+#pagebreak()
+*Deux programmes de calcul*
+
+#grid(columns:(1fr,1fr), gutter:1em, stroke : 0pt)[
+#cadre[*Programme 1 :*\
+Je choisis un nombre\
+je le multiplie par 3\
+j'ajoute 4 au résultat\
+je divise le résultat par 2
+]
+
+$->$ *Quel nombre ai-je choisi si j'obtiens 17 ?*
+][
+#cadre[
+*Programme 2*\
+Je choisis un nombre\
+Je lui ajoute 5\
+Je le multiplie par 4\
+Je soustrais le nombre choisi
+]
+
+$->$ *Quel nombre ai-je choisi si j'obtiens 23 ? Si j'obtiens 24 ?*
+]
+
+#correction[
+#grid(columns:(1fr,1fr), gutter:1em, stroke : 0pt)[
+$ 17 times 2 = 34\
+34 - 4 = 30\
+30 div 3 = 10 $
+
+Ou par essais-ajustements
+][
+On note $x$ le nombre choisi au début
+
+$ (x + 5)times 4 - x &= 23\
+4x + 20 - x &= 23\
+3x + 20 &= 23\
+3x &= 3\
+x &= 1 $
+
+On note $x$ ...
+$ (x + 5)times 4 - x &= 24\
+&dots.v\
+x &= 4/3
+$
+
+]
+]
+
+#rq[Pour le pgm 1, les élèves vont trouver en tatonnant ou en remontant le programme.\
+Si on veut les faire remonter le programme on peut remplacer 17 par 3 (et le résultat serait alors $2/3$)
+
+Pour le programme 2, les élèves peuvent trouver pour 23, mais vont devoir poser l'équation pour 24
+]
+
+
