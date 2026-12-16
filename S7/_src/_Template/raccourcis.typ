@@ -326,3 +326,4 @@
 #let opp = $"opp"$
 
 #let wip = align(center, image("WIP.png", width: 50%))
+#let angle(u, v) = $hat((#u, #v))$

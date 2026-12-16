@@ -41,6 +41,18 @@ $arrow(O A) dot arrow(O B) = cases(O H dot O B &si arrow(O H) et arrow(O B) "ont
 - Le produit scalaire permet de caractériser l'orthogonalité
 - Connaitre la valeur de $au dot av$ donne très peu d'informations sur $au$ et $av$
 
+#demo[
+
+Trigo avé le triangle rectangle $A H C$, $H$ étant le projetté orthogonal de $C$ sur $[A B]$
+
+#attention[
+  Il y a deux cas : si $H$ appartient à $[A B]$ ou non
+]
+
+(cas $au = 0$ ou $av = 0$ à traiter à part car l'angle $angle(au, av)$ n'existe pas)
+]
+
+#pagebreak()
 #def("du supérieur")[
 Soit E un espace vectoriel réel. Un *produit scalaire* est...
 - une forme : $E times E --> RR$
@@ -64,7 +76,12 @@ Soit E un espace vectoriel réel. Un *produit scalaire* est...
   alors $au dot av = x x' + y y'$]
 
 
-#demo[#wip]
+#demo[
+
+
+
+
+]
 
 
 #memo[
@@ -88,7 +105,7 @@ $->$ demo 2 : activité précédente
 #thm[d'Al Kashi][
 Soit $A B C$ un triangle
 $ A C^2 = A B^2 + B C^2 - 2 A B dot B C cos(hat(A B C)) $
-(généralisationd de pythagore)
+(généralisation de pythagore)
 ]
 #rq("- à quoi ça sert ?")[
   - Si je connais les longueurs de deux côtés et l'angle entre les deux, alors je connais la longueur du dernier côté
