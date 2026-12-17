@@ -210,4 +210,22 @@ Tom lance plein de fois deux pièces pour être fixé
 
 
 #pagebreak()
+#def[On appelle *probabilité* toute application $P : Omega --> [0,1]$ telle que
+- $P(Omega) = 1$
+- $A inter B = es => P(A union B) = P(A)+P(B)$]
 
+#prop[
+  - $P(ol(A)) = 1-P(A)$
+  - $P(A union B) + P(A inter B) = P(A) + P(B)$
+]
+
+#demo[
+*1.* ok
+
+*2.*\
+$ P(A union B) &= P(A union (B inter ol(A)))\
+&= P(A) + P(B inter ol(A))\
+&= P(A) + P(B)(1-P(A))\
+&= P(A) + P(B) - P(A)P(B)\
+&= P(A) + P(B) - P(A inter B) $
+]

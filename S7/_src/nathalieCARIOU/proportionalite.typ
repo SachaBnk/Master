@@ -372,14 +372,14 @@ Le rapport entre l'ordonnée et l'abscisse est constant pour n'importe quel poin
 #exercice("2 - TD4")[\
 *1.* Laquelle des deux situations ci-dessous proposeriez-vous pour introduire les fonctions linéaires en troisième ? Justifiez votre choix en vous appuyant sur le texte précédent.
 
-#table(columns:(1fr,1fr), inset: 1em)[
-*Situation 1 :* Collées sur une vitrine, de grandes affiches annoncent une réduction de 30 % sur toute la boutique.
+#grid(columns:(1fr,1fr))[
+#cadre[*Situation 1 :* Collées sur une vitrine, de grandes affiches annoncent une réduction de 30 % sur toute la boutique.]
 ][
-*Situation 2 :*
+#cadre[*Situation 2 :*
 Le professeur a préparé une bande de papier de $3c m$ de large, enroulée, qu'il déroule lentement devant les élèves, comme indiqué sur la figure ci-dessous, le cylindre de papier face à lui. Il pose aux élèves la question : *« Que voyez-vous lorsque je déroule la bande ? » Puis dans un deuxième temps, il demande : « Qu'est ce qui reste fixe ? Qu'est ce qui varie ? »*
 ]
-*2.* À partir de l'activité choisie, proposez un scénario pédagogique dont l'objectif est d'introduire la notion de fonction linéaire.
 ]
+*2.* À partir de l'activité choisie, proposez un scénario pédagogique dont l'objectif est d'introduire la notion de fonction linéaire.]
 
 #grid(inset : 0.5em, columns:(1fr, 1fr), grid.header([*Situation 1*], [*Situation 2*]))[
 - modèle discret
@@ -391,7 +391,9 @@ Le professeur a préparé une bande de papier de $3c m$ de large, enroulée, qu'
 - modèle continu
 - situation de proportionnalité : aire ou périmètre en fonction de la largeur déroulée
 - dépendance des grandeurs *très visible* par l'aspect manipulatoire
-
-
-
 ]
+
+= Grandeurs quotients et obstacles didactiques
+
+#rq[On préfèrera dire "kilomètres par heure" plutôt que "kilomètres heures"]
+

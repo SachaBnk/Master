@@ -4,6 +4,7 @@
 
 #set text(font: "Arial",size: 12pt, lang: "fr")
 #import "@preview/longops:0.2.0": addition, soustraction, multiplication, division, racine
+#import "@preview/tablem:0.3.0": tablem
 
 #frontpage("Calcul littéral")
 
@@ -286,10 +287,12 @@ Michel a 25 bonbons
 #rq[Ici l'élève peut retrouver 25 arithmétiquement, il faudrait ne pas travailler avec les décompositions de 100 pour læ motiver]
 
 
-- *Principe 1 : proposer des problèmes dans lesquels les outils introduits sont nécessaires*
-- *Principe 2 : Ne pas indiquer de méthode de résolution* (en particulier l'usage d'une lettre)
-
 #memo[
+*Principe 1 : proposer des problèmes dans lesquels les outils introduits sont nécessaires*\
+*Principe 2 : Ne pas indiquer de méthode de résolution* (en particulier l'usage d'une lettre)\
+*Principe 3 : favoriser le changement de registres* 
+
+
 *Au niveau des démarches de résolution *
 - en arithmétique : du connu vers l'inconnu
 - en algèbre : du connu vers l'inconnu
@@ -355,3 +358,35 @@ Pour le programme 2, les élèves peuvent trouver pour 23, mais vont devoir pose
 ]
 
 
+#pagebreak()
+== Schémas en barres
+
+#activite[
+Un cashprize de 320€ est répartit en trois primes : bronze, argent et or. La prime or vaut 70€ de plus que la prime argent, et la prime bronze vaut 80€ de moins que la prime argent. *Combien vaut chaque prime ?*
+]
+
+#correction[
+On modélise le problème avec un schéma en barres :
+
+#align(center, tablem(columns:(1fr,2fr,1fr,1fr,2fr,2fr))[
+  |320|<|<|<|<|<|
+  |$x$|80|$x$|$x$|80|70|
+  |*bronze*|*argent*|<|*or*|<|<|
+])
+
+Ce qui nous donne :
+
+#align(center, tablem(columns:(1fr,1fr,1fr,6fr))[
+  |320|<|<|<|
+  |$x$|$x$|$x$|230|
+])
+
+Ou encore :
+
+#align(center, tablem(columns:(1fr,1fr,1fr, 6fr))[
+  |90 |<  |<  |230|
+  |$x$|$x$|$x$|230|
+])
+
+$x = 30$,\
+*la prime bronze vaut $30€$, la prime argent vaut $110€$ et la prime or vaut $180€$*]
